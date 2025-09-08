@@ -1,0 +1,7 @@
+{
+  "name": "RoomCraft AI",
+  "description": "An AI-powered app to instantly reimagine your space. Snap a photo of your room and get design inspiration in seconds.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
